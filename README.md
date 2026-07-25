@@ -15,10 +15,6 @@
 
 A **CS major** and math-first ML engineer. My edge is the mathematics underneath the models — and I like taking an idea all the way from a notebook to something that actually runs in production.
 
-## What I'm building now
-
-- **LLM inference engine, from scratch** — implementing transformer inference end to end (tokenization, attention, KV-caching, sampling) to really understand what makes model serving fast.
-
 ## Things I've built
 
 - **Conversational crime-intelligence agent** — a natural-language interface over structured crime data. Built with Next.js, Groq, and Turso; deployed on Hugging Face Spaces.
